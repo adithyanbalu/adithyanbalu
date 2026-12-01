@@ -1,6 +1,4 @@
- <!-- Profile README for github.com/adithyanbalu -->
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:6C2BD9,100:9B5DE5&height=200&section=header&text=Adithyan%20B&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
@@ -77,18 +75,27 @@ An AI-powered predictive maintenance system that analyzes industrial machine dat
 
 [![Repository](https://img.shields.io/badge/View_Repository-8B5CF6?style=for-the-badge&logo=github)](https://github.com/adithyanbalu/AI-Based-Industrial-Maintenance-and-Process-Optimization)
 
-### 2. 🎤 AI Interview Platform
+### 2. 💳 RecoverX – AI-Powered Revenue Recovery Platform
 
-An AI-powered interview preparation platform designed to help users practice and improve their interview skills.
+An AI-powered revenue recovery platform designed to help businesses intelligently manage failed payment transactions and make smarter recovery decisions.
 
-- Next.js, React, and TypeScript frontend.
-- Spring Boot and Java backend.
-- PostgreSQL database.
-- Gemini API and Groq API integration.
+**Key Features & Development Goals:**
 
-**Status:** Under development.
+- 💳 **Payment Management:** Track payment transactions, statuses, failure reasons, retry attempts, and customer payment history.
+- 🤖 **AI-Assisted Recovery:** Analyze payment failure reasons and payment history to support recovery decisions.
+- 🔄 **Recovery Decision Engine:** Recommend retry, payment reminders, stopping recovery, or manual review.
+- 🛡️ **Recovery Guardrails:** Validate recovery eligibility and enforce retry limits before automated actions.
+- 📋 **Audit Logs:** Maintain traceable records of recovery decisions and activities.
+- 📊 **Analytics Dashboard:** Provide insights into payment failures, recovery activity, and revenue recovery performance.
 
-[![Repository](https://img.shields.io/badge/View_Repository-8B5CF6?style=for-the-badge&logo=github)](https://github.com/adithyanbalu/AI-Interview-Platform)
+**Technology Stack:**
+
+- Frontend: Next.js, React, TypeScript.
+- Backend: Java, Spring Boot.
+- AI Integration: Gemini AI.
+- Architecture: REST API-based full-stack application.
+
+[![Repository](https://img.shields.io/badge/View_Repository-8B5CF6?style=for-the-badge&logo=github)](https://github.com/adithyanbalu/RecoverX)
 
 ### 3. 📚 BookVerse – Smart Library Management System
 
