@@ -104,20 +104,6 @@ A database-driven library management application designed to simplify book disco
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=adithyanbalu&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithyanbalu&layout=compact&theme=midnight-purple&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=adithyanbalu&theme=midnight-purple&hide_border=true" />
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 - Building AI-powered applications.
