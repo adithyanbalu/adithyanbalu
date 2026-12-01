@@ -9,7 +9,7 @@
 *Building intelligent solutions. Turning ideas into reality.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-adithyanbalu-181717?style=for-the-badge&logo=github)](https://github.com/adithyanbalu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adithyanbalu.github.io/BookVerse-SmartLibrary/)
+
 
 </div>
 
