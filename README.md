@@ -107,7 +107,6 @@ A database-driven library management application designed to simplify book disco
 - HTML, CSS, and JavaScript frontend.
 
 [![Repository](https://img.shields.io/badge/View_Repository-8B5CF6?style=for-the-badge&logo=github)](https://github.com/adithyanbalu/BookVerse-SmartLibrary)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adithyanbalu.github.io/BookVerse-SmartLibrary/)
 
 ---
 
